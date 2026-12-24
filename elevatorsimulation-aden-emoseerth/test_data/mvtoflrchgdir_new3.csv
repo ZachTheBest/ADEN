@@ -1,0 +1,5 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,1,1,4,TRUE,1000,move elevator to floor 4 and stop
+30,1,3,5,TRUE,1000,elevator should move to floor 3 and pick up this passenger
+31,1,3,1,TRUE,1000,and not this passenger
+31,1,2,5,TRUE,1000,used to create condition where ups > downs; should not change what elevator does

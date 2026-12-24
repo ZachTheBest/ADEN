@@ -1,0 +1,20 @@
+Repo,File,Method,Visibility,Start,End,JavaDoc,Lines,Check,Magic,Unsupported,Style Errors
+tree,MyBST.java,MyBST,public,36,41,true,3,false,false,false,0
+tree,MyBST.java,getRoot,public,48,51,true,1,false,false,false,0
+tree,MyBST.java,getSize,public,58,61,true,1,false,false,false,0
+tree,MyBST.java,insert,public,70,96,true,17,false,false,false,0
+tree,MyBST.java,search,public,104,118,true,8,false,false,false,0
+tree,MyBST.java,getStrOrder,public,126,128,true,1,false,false,false,0
+tree,MyBST.java,preorder,public,136,142,true,3,false,false,false,0
+tree,MyBST.java,preorder,private,150,157,true,3,false,false,false,0
+tree,MyBST.java,inorder,public,165,171,true,3,false,false,false,0
+tree,MyBST.java,inorder,private,179,186,true,3,false,false,false,0
+tree,MyBST.java,postorder,public,194,200,true,3,false,false,false,0
+tree,MyBST.java,postorder,private,208,215,true,3,false,false,false,0
+tree,MyBST.java,levelorder,public,225,239,true,12,false,false,false,0
+tree,MyBST.java,getMatchingNode,private,247,264,true,11,false,false,false,0
+tree,MyBST.java,connectToParent,private,276,291,true,8,false,false,false,0
+tree,MyBST.java,findLeftMostNode,private,299,309,true,8,false,false,false,0
+tree,MyBST.java,case2,private,318,339,true,17,false,false,false,0
+tree,MyBST.java,case3,private,347,371,true,17,false,false,false,0
+tree,MyBST.java,remove,public,379,417,true,24,false,false,false,0

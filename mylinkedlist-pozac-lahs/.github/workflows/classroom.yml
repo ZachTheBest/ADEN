@@ -1,0 +1,38 @@
+name: Autograding Tests
+'on':
+- push
+- workflow_dispatch
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up JDK 21 for x64
+      uses: actions/setup-java@v4
+      with:
+         java-version: 21 
+         distribution: temurin
+         architecture: x64      
+    - name: move file
+      run: mv ./gitbuild ./build.gradle
+    - name: LinkedListTests
+      id: linkedlisttests
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: LinkedListTests
+        setup-command: ''
+        command: gradle test --tests "MyLinkedListTester"
+        timeout: 5
+    - name: Autograding Reporter
+      uses: education/autograding-grading-reporter@v1
+      env:
+        LINKEDLISTTESTS_RESULTS: "${{steps.linkedlisttests.outputs.result}}"
+      with:
+        runners: linkedlisttests

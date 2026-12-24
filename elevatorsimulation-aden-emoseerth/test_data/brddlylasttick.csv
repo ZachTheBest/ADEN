@@ -1,0 +1,4 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,5,1,3,FALSE,1000,boards
+6,2,1,4,FALSE,1000,"arrives during last tick of prior passenger, should force one more tick"
+7,2,2,1,TRUE,1000,

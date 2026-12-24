@@ -1,0 +1,4 @@
+Time,NumPass,FromFloor,To Floor,Polite,Wait,
+10,9,1,3,TRUE,1000,gets on
+11,6,2,3,TRUE,1000,gets on
+12,2,2,3,TRUE,1000,skipped but should be reported on same tick as boarded passengers

@@ -1,0 +1,138 @@
+AnalyzeCode Version 1.14
+
+Processing File: HuffmanCompressionUtilities.java
+Analyzing Method: HuffmanCompressionUtilities   Lines: 55 to 66
+Method: HuffmanCompressionUtilities     Lines: 55 to 66
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getTreeRoot   Lines: 73 to 76
+Method: getTreeRoot     Lines: 73 to 76
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getEncodeMap   Lines: 83 to 86
+Method: getEncodeMap     Lines: 83 to 86
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: readFreqWeights   Lines: 96 to 129
+Method: readFreqWeights     Lines: 96 to 129
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 24
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: initializeHuffmanQueue   Lines: 139 to 148
+Method: initializeHuffmanQueue     Lines: 139 to 148
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 5
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: setWeights   Lines: 155 to 165
+Method: setWeights     Lines: 155 to 165
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: buildHuffmanTree   Lines: 182 to 206
+Method: buildHuffmanTree     Lines: 182 to 206
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 14
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: printNodeInfo   Lines: 216 to 223
+Method: printNodeInfo     Lines: 216 to 223
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 5
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: createHuffmanCodes   Lines: 238 to 250
+Method: createHuffmanCodes     Lines: 238 to 250
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: printHuffmanTree   Lines: 261 to 288
+Method: printHuffmanTree     Lines: 261 to 288
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 22
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: printEncodeMapToFile   Lines: 301 to 321
+Method: printEncodeMapToFile     Lines: 301 to 321
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 15
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: dumpQueue   Lines: 330 to 343
+Method: dumpQueue     Lines: 330 to 343
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 10
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: traverseTree   Lines: 362 to 377
+Method: traverseTree     Lines: 362 to 377
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 11
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: decodeString   Lines: 387 to 393
+Method: decodeString     Lines: 387 to 393
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 2
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: toString   Lines: 400 to 403
+Method: toString     Lines: 400 to 403
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

@@ -1,0 +1,4 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait
+2,1,1,6,TRUE,1000,
+42,3,2,6,FALSE,1000
+42,5,4,2,FALSE,1000

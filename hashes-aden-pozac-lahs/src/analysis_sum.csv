@@ -1,0 +1,20 @@
+Repo,File,Method,Visibility,Start,End,JavaDoc,Lines,Check,Magic,Unsupported,Style Errors
+src,IntHashBenchmarkBTest.java,setUpBeforeClass,protected,124,133,true,6,false,false,false,0
+src,IntHashBenchmarkBTest.java,writeBenchMarkData,protected,145,173,true,29,true,false,false,0
+src,IntHashBenchmarkBTest.java,writeHashAnalysisData,protected,185,216,true,32,true,false,false,0
+src,IntHashBenchmarkBTest.java,tearDownAfterClass,protected,224,231,true,4,false,false,false,0
+src,IntHashBenchmarkBTest.java,setUp,protected,238,240,true,0,false,false,false,0
+src,IntHashBenchmarkBTest.java,tearDown,protected,247,249,true,0,false,false,false,0
+src,IntHashBenchmarkBTest.java,benchmark_LP_test,protected,272,313,true,27,false,true,false,0
+src,IntHashBenchmarkBTest.java,benchmark_QP_test,protected,336,373,true,27,false,true,false,0
+src,IntHashBenchmarkBTest.java,benchmark_LL_test,protected,396,432,true,27,false,true,false,0
+src,IntHashBenchmarkBTest.java,benchmark_Cuckoo_test,protected,455,491,true,27,false,true,false,0
+src,IntHashBenchmarkBTest.java,measureContains,private,499,510,true,8,false,false,false,0
+src,IntHashBenchmarkBTest.java,measureRemove,private,518,529,true,8,false,false,false,0
+src,IntHashBenchmarkBTest.java,measureAdd,private,537,548,true,8,false,false,false,0
+src,IntHashBenchmarkBTest.java,analyzeHash,private,559,566,true,3,false,false,false,0
+src,IntHashBenchmarkBTest.java,analyzeLPHash,private,592,617,true,22,false,false,false,0
+src,IntHashBenchmarkBTest.java,genNRandomInts,private,626,629,true,2,false,false,false,0
+src,IntHashBenchmarkBTest.java,processInputFile,private,637,645,true,7,false,false,false,0
+src,IntHashBenchmarkBTest.java,shuffleArray,private,655,664,false,7,false,false,false,0
+src,IntHashBenchmarkBTest.java,reportData,private,673,681,true,7,false,false,false,0

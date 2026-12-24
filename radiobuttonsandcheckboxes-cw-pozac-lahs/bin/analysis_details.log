@@ -1,0 +1,21 @@
+AnalyzeCode Version 1.12
+
+Processing File: RadioButtonsAndCheckBoxes.java
+Analyzing Method: start   Lines: 23 to 109
+Method: start     Lines: 23 to 109
+         Visibility: public
+   Javadoc Comments: false
+    Code Line Count: 44
+  Style Error Count: 0
+      Magic Numbers: true[35:1000,35:800,55:100,55:200,56:24,76:150,76:400,76:50,77:300,77:350,77:120,77:100,79:550,79:400,79:80,79:50,85:10]
+        Unsupported: false
+
+Analyzing Method: main   Lines: 111 to 113
+Method: main     Lines: 111 to 113
+         Visibility: public
+   Javadoc Comments: false
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

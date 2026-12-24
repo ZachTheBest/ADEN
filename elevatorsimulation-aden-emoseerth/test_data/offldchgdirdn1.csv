@@ -1,0 +1,7 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,1,1,4,TRUE,1000,moves elevator to floor 4
+25,1,4,1,TRUE,1000,changes direction during offload
+25,1,1,4,TRUE,1000,should pick up after servicing all down calls
+25,1,2,3,TRUE,1000,"pick up after servicing prior passenger, should not change direction"
+25,1,2,1,TRUE,75,should pick up on way down
+25,1,3,4,TRUE,1000,should be picked up last

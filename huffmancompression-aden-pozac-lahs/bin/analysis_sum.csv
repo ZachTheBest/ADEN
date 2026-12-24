@@ -1,0 +1,16 @@
+Repo,File,Method,Visibility,Start,End,JavaDoc,Lines,Check,Magic,Unsupported,Style Errors
+src,HuffmanCompressionUtilities.java,HuffmanCompressionUtilities,public,55,66,true,6,false,false,false,0
+src,HuffmanCompressionUtilities.java,getTreeRoot,protected,73,76,true,1,false,false,false,0
+src,HuffmanCompressionUtilities.java,getEncodeMap,protected,83,86,true,1,false,false,false,0
+src,HuffmanCompressionUtilities.java,readFreqWeights,protected,96,129,true,24,false,false,false,0
+src,HuffmanCompressionUtilities.java,initializeHuffmanQueue,protected,139,148,true,5,false,false,false,0
+src,HuffmanCompressionUtilities.java,setWeights,protected,155,165,true,6,false,false,false,0
+src,HuffmanCompressionUtilities.java,buildHuffmanTree,protected,182,206,true,14,false,false,false,0
+src,HuffmanCompressionUtilities.java,printNodeInfo,private,216,223,true,5,false,false,false,0
+src,HuffmanCompressionUtilities.java,createHuffmanCodes,protected,238,250,true,7,false,false,false,0
+src,HuffmanCompressionUtilities.java,printHuffmanTree,protected,261,288,true,22,false,false,false,0
+src,HuffmanCompressionUtilities.java,printEncodeMapToFile,protected,301,321,true,15,false,false,false,0
+src,HuffmanCompressionUtilities.java,dumpQueue,protected,330,343,true,10,false,false,false,0
+src,HuffmanCompressionUtilities.java,traverseTree,private,362,377,true,11,false,false,false,0
+src,HuffmanCompressionUtilities.java,decodeString,protected,387,393,true,2,false,false,false,0
+src,HuffmanCompressionUtilities.java,toString,public,400,403,true,1,false,false,false,0

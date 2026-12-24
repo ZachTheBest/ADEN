@@ -1,0 +1,15 @@
+Repo,File,Method,Visibility,Start,End,JavaDoc,Lines,Check,Magic,Unsupported,Style Errors
+src,ExpressionEvaluator.java,convertToTokens,private,46,78,true,29,false,false,false,0
+src,ExpressionEvaluator.java,padTokensWithSpaces,protected,91,97,true,2,false,false,false,0
+src,ExpressionEvaluator.java,identifyTokenType,protected,107,130,true,16,false,false,false,0
+src,ExpressionEvaluator.java,evaluateExpression,protected,145,184,true,30,false,false,false,0
+src,ExpressionEvaluator.java,isOperator,private,194,196,true,1,false,false,false,0
+src,ExpressionEvaluator.java,implicitMultiplication,private,205,220,true,6,false,false,false,0
+src,ExpressionEvaluator.java,precedence,private,228,236,true,7,false,false,false,0
+src,ExpressionEvaluator.java,isNumeric,private,244,253,true,7,false,false,false,0
+src,ExpressionEvaluator.java,applyTopOperator,private,259,285,true,24,false,false,false,0
+src,ExpressionEvaluator.java,checkDataErrors,private,293,320,true,16,false,false,false,0
+src,ExpressionEvaluator.java,checkOpErrors,private,328,370,true,27,false,false,false,0
+src,ExpressionEvaluator.java,checkParenErrors,private,378,399,true,20,false,false,false,0
+src,ExpressionEvaluator.java,mainComputation,private,407,430,true,23,true,false,false,0
+src,ExpressionEvaluator.java,checkDivZero,private,437,444,true,6,false,false,false,0

@@ -1,0 +1,1 @@
+-f src/GenWeights.java src/HuffmanTreeNode.java src/HuffmanCompressionUtilities.java src/BinaryIO.java src/EncodeDecode.java src/HuffmanCompressionUtilities.java 

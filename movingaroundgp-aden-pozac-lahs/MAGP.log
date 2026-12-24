@@ -1,0 +1,35 @@
+INFO - Logging ENABLED
+INFO - Detected state change from 0 to 1
+INFO - Changing duration from 1000ms to 500ms
+INFO - Changing duration from 500ms to 250ms
+INFO - Detected state change from 1 to 2
+INFO - Changing duration from 250ms to 125ms
+INFO - Detected state change from 2 to 3
+INFO - Detected state change from 3 to 0
+INFO - Detected state change from 0 to 1
+INFO - Changing duration from 124ms to 62ms
+INFO - Detected state change from 1 to 2
+INFO - Detected state change from 2 to 3
+INFO - Detected state change from 3 to 0
+INFO - Detected state change from 0 to 1
+INFO - Detected state change from 1 to 2
+INFO - Changing duration from 62ms to 124ms
+INFO - Detected state change from 2 to 3
+INFO - Detected state change from 3 to 0
+INFO - Changing duration from 124ms to 248ms
+INFO - Changing duration from 248ms to 496ms
+INFO - Detected state change from 0 to 1
+INFO - Changing duration from 496ms to 992ms
+INFO - Changing duration from 992ms to 496ms
+INFO - Changing duration from 496ms to 248ms
+INFO - Changing duration from 248ms to 124ms
+INFO - Changing duration from 124ms to 62ms
+INFO - Detected state change from 1 to 2
+INFO - Detected state change from 2 to 3
+INFO - Detected state change from 3 to 0
+INFO - Detected state change from 0 to 1
+INFO - Detected state change from 1 to 2
+INFO - Detected state change from 2 to 3
+INFO - Detected state change from 3 to 0
+INFO - Detected state change from 0 to 1
+INFO - Logging DISABLED

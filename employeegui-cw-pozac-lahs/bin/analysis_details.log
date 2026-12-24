@@ -1,0 +1,156 @@
+AnalyzeCode Version 1.12
+
+Processing File: ListController.java
+Analyzing Method: ListController   Lines: 32 to 37
+Method: ListController     Lines: 32 to 37
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: addEmployee   Lines: 52 to 104
+Method: addEmployee     Lines: 52 to 104
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 30
+  Style Error Count: 0
+      Magic Numbers: true[87:16,89:70,92:16,95:31200.0]
+        Unsupported: false
+
+Analyzing Method: blankSect   Lines: 118 to 122
+Method: blankSect     Lines: 118 to 122
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: SSNChecker   Lines: 130 to 140
+Method: SSNChecker     Lines: 130 to 140
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: isEmpty   Lines: 148 to 150
+Method: isEmpty     Lines: 148 to 150
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getEmployeeDataStr   Lines: 157 to 165
+Method: getEmployeeDataStr     Lines: 157 to 165
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 5
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: saveEmployeeDB   Lines: 170 to 196
+Method: saveEmployeeDB     Lines: 170 to 196
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 18
+  Style Error Count: 1
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: initializeEmployeeDB   Lines: 201 to 224
+Method: initializeEmployeeDB     Lines: 201 to 224
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 20
+  Style Error Count: 0
+      Magic Numbers: true[213:3,213:4,213:5,213:6,213:7,213:8]
+        Unsupported: false
+
+Analyzing Method: sortByID   Lines: 231 to 233
+Method: sortByID     Lines: 231 to 233
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: sortByName   Lines: 238 to 240
+Method: sortByName     Lines: 238 to 240
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: sortBySalary   Lines: 245 to 247
+Method: sortBySalary     Lines: 245 to 247
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: compare   Lines: 262 to 264
+Method: compare     Lines: 262 to 264
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: compare   Lines: 279 to 283
+Method: compare     Lines: 279 to 283
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: compare   Lines: 298 to 300
+Method: compare     Lines: 298 to 300
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getNumEmployees   Lines: 309 to 311
+Method: getNumEmployees     Lines: 309 to 311
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getEmployees   Lines: 319 to 321
+Method: getEmployees     Lines: 319 to 321
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: resetStaticID   Lines: 327 to 330
+Method: resetStaticID     Lines: 327 to 330
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 2
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

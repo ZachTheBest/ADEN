@@ -1,0 +1,18 @@
+Repo,File,Method,Visibility,Start,End,JavaDoc,Lines,Check,Magic,Unsupported,Style Errors
+src,ListController.java,ListController,public,32,37,true,3,false,false,false,0
+src,ListController.java,addEmployee,protected,52,104,true,30,false,true,false,0
+src,ListController.java,blankSect,private,118,122,true,1,false,false,false,0
+src,ListController.java,SSNChecker,private,130,140,true,6,false,false,false,0
+src,ListController.java,isEmpty,private,148,150,true,1,false,false,false,0
+src,ListController.java,getEmployeeDataStr,public,157,165,true,5,false,false,false,0
+src,ListController.java,saveEmployeeDB,protected,170,196,true,18,false,false,false,1
+src,ListController.java,initializeEmployeeDB,private,201,224,true,20,false,true,false,0
+src,ListController.java,sortByID,protected,231,233,true,1,false,false,false,0
+src,ListController.java,sortByName,protected,238,240,true,1,false,false,false,0
+src,ListController.java,sortBySalary,protected,245,247,true,1,false,false,false,0
+src,ListController.java,compare,public,262,264,true,1,false,false,false,0
+src,ListController.java,compare,public,279,283,true,3,false,false,false,0
+src,ListController.java,compare,public,298,300,true,1,false,false,false,0
+src,ListController.java,getNumEmployees,public,309,311,true,1,false,false,false,0
+src,ListController.java,getEmployees,public,319,321,true,1,false,false,false,0
+src,ListController.java,resetStaticID,protected,327,330,true,2,false,false,false,0

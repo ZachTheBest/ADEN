@@ -1,0 +1,32 @@
+
+
+Processing Reference Log File: GiveUpTest5.log
+Checking Test Log File: GiveUpTest5.log
+Capacity Check PASSED
+Floor Ticks Check PASSED
+Door Ticks Check PASSED
+Pass Per Tick Check PASSED
+Initial State Check PASSED
+Initial Floor Check PASSED
+Checking Calls:
+All Calls Matched - PASS
+Checking States:
+All States Matched - PASS
+Checking Boards:
+Error Detected in Processing Boards:
+Test Log File: Time=15   NumPass=1   Floor=1   Dir=Up   ID=4
+Ref Log File:  Time=16   NumPass=1   Floor=1   Dir=Up   ID=4
+Board check FAILED
+Checking Arrivals:
+All Arrivals Matched - PASS
+Checking Skips:
+Error Detected in Processing Skips:
+Test Log File: Time=13   NumPass=3   Floor=1   Dir=Up   ID=2
+Ref Log File:  Time=13   NumPass=4   Floor=1   Dir=Up   ID=1
+Skips check FAILED
+Checking GiveUps:
+Error Detected in Processing GiveUps:
+Test Log File: Time=13   NumPass=4   Floor=1   Dir=Up   ID=1
+Ref Log File:  Time=14   NumPass=4   Floor=1   Dir=Up   ID=1
+GiveUp check FAILED
+End of Simulation Check PASSED

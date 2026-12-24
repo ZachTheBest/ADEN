@@ -1,0 +1,47 @@
+name: Autograding Tests
+'on':
+- push
+- workflow_dispatch
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up JDK 8 for x64
+      uses: actions/setup-java@v4
+      with:
+         java-version: 21
+         distribution: temurin
+         architecture: x64      
+    - name: move file
+      run: mv ./gitbuild ./build.gradle
+    - name: MyBSTTest
+      id: MyBSTTest
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: MyBSTTest
+        setup-command: ''
+        command: gradle test --tests "MyBSTTest"
+        timeout: 200
+    - name: MyBSTPart2Test
+      id: MyBSTPart2Test
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: MyBSTPart2Test
+        setup-command: ''
+        command: gradle test --tests "MyBSTPart2Test"
+        timeout: 200
+    - name: Autograding Reporter
+      uses: education/autograding-grading-reporter@v1
+      env:
+        MYBSTTEST_RESULTS: "${{steps.mybsttest.outputs.result}}"
+        MYBSTPART2TEST_RESULTS: "${{steps.mybstpart2test.outputs.result}}"
+      with:
+        runners: mybsttest,mybstpart2test

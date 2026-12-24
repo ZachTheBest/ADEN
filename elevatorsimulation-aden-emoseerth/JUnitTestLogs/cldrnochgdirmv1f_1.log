@@ -1,0 +1,55 @@
+INFO    CONFIG:   Capacity=15   Ticks-Floor=5   Ticks-Door=2   Ticks-Passengers=3   CurrState=STOP      CurrFloor=1
+INFO    Time=2   Called=3 Floor=1 Dir=Up   passID=0
+INFO    Time=3   Prev State: STOP      Curr State: OPENDR    PrevFloor: 1   CurrFloor: 1
+INFO    Time=5   Prev State: OPENDR    Curr State: BOARD     PrevFloor: 1   CurrFloor: 1
+INFO    Time=5   Board=3 Floor=1 Dir=Up   passID=0
+INFO    Time=6   Called=2 Floor=6 Dir=Down   passID=1
+INFO    Time=6   Prev State: BOARD     Curr State: CLOSEDR   PrevFloor: 1   CurrFloor: 1
+INFO    Time=8   Prev State: CLOSEDR   Curr State: MV1FLR    PrevFloor: 1   CurrFloor: 1
+INFO    Time=17   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 1   CurrFloor: 2
+INFO    Time=22   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 2   CurrFloor: 3
+INFO    Time=27   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 3   CurrFloor: 4
+INFO    Time=32   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 4   CurrFloor: 5
+INFO    Time=33   Prev State: MV1FLR    Curr State: OPENDR    PrevFloor: 5   CurrFloor: 6
+INFO    Time=35   Prev State: OPENDR    Curr State: OFFLD     PrevFloor: 6   CurrFloor: 6
+INFO    Time=35   Arrived=3 Floor=6 passID=0
+INFO    Time=36   Prev State: OFFLD     Curr State: BOARD     PrevFloor: 6   CurrFloor: 6
+INFO    Time=36   Board=2 Floor=6 Dir=Down   passID=1
+INFO    Time=37   Prev State: BOARD     Curr State: CLOSEDR   PrevFloor: 6   CurrFloor: 6
+INFO    Time=39   Prev State: CLOSEDR   Curr State: MV1FLR    PrevFloor: 6   CurrFloor: 6
+INFO    Time=44   Prev State: MV1FLR    Curr State: OPENDR    PrevFloor: 6   CurrFloor: 5
+INFO    Time=46   Called=2 Floor=6 Dir=Down   passID=2
+INFO    Time=46   Prev State: OPENDR    Curr State: OFFLD     PrevFloor: 5   CurrFloor: 5
+INFO    Time=46   Arrived=2 Floor=5 passID=1
+INFO    Time=47   Prev State: OFFLD     Curr State: CLOSEDR   PrevFloor: 5   CurrFloor: 5
+INFO    Time=48   Called=3 Floor=1 Dir=Up   passID=3
+INFO    Time=49   Prev State: CLOSEDR   Curr State: MV1FLR    PrevFloor: 5   CurrFloor: 5
+INFO    Time=58   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 5   CurrFloor: 4
+INFO    Time=63   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 4   CurrFloor: 3
+INFO    Time=68   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 3   CurrFloor: 2
+INFO    Time=69   Prev State: MV1FLR    Curr State: OPENDR    PrevFloor: 2   CurrFloor: 1
+INFO    Time=71   Prev State: OPENDR    Curr State: BOARD     PrevFloor: 1   CurrFloor: 1
+INFO    Time=71   Board=3 Floor=1 Dir=Up   passID=3
+INFO    Time=72   Prev State: BOARD     Curr State: CLOSEDR   PrevFloor: 1   CurrFloor: 1
+INFO    Time=74   Prev State: CLOSEDR   Curr State: MV1FLR    PrevFloor: 1   CurrFloor: 1
+INFO    Time=83   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 1   CurrFloor: 2
+INFO    Time=88   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 2   CurrFloor: 3
+INFO    Time=93   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 3   CurrFloor: 4
+INFO    Time=98   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 4   CurrFloor: 5
+INFO    Time=99   Prev State: MV1FLR    Curr State: OPENDR    PrevFloor: 5   CurrFloor: 6
+INFO    Time=101   Prev State: OPENDR    Curr State: OFFLD     PrevFloor: 6   CurrFloor: 6
+INFO    Time=101   Arrived=3 Floor=6 passID=3
+INFO    Time=102   Prev State: OFFLD     Curr State: BOARD     PrevFloor: 6   CurrFloor: 6
+INFO    Time=102   Board=2 Floor=6 Dir=Down   passID=2
+INFO    Time=103   Prev State: BOARD     Curr State: CLOSEDR   PrevFloor: 6   CurrFloor: 6
+INFO    Time=105   Prev State: CLOSEDR   Curr State: MV1FLR    PrevFloor: 6   CurrFloor: 6
+INFO    Time=114   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 6   CurrFloor: 5
+INFO    Time=119   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 5   CurrFloor: 4
+INFO    Time=124   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 4   CurrFloor: 3
+INFO    Time=129   Prev State: MV1FLR    Curr State: MV1FLR    PrevFloor: 3   CurrFloor: 2
+INFO    Time=130   Prev State: MV1FLR    Curr State: OPENDR    PrevFloor: 2   CurrFloor: 1
+INFO    Time=132   Prev State: OPENDR    Curr State: OFFLD     PrevFloor: 1   CurrFloor: 1
+INFO    Time=132   Arrived=2 Floor=1 passID=2
+INFO    Time=133   Prev State: OFFLD     Curr State: CLOSEDR   PrevFloor: 1   CurrFloor: 1
+INFO    Time=135   Prev State: CLOSEDR   Curr State: STOP      PrevFloor: 1   CurrFloor: 1
+INFO    Time=136   Detected End of Simulation

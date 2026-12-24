@@ -1,0 +1,82 @@
+name: Autograding Tests
+'on':
+- push
+- workflow_dispatch
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: windows-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up JDK 21 for x64
+      uses: actions/setup-java@v4
+      with:
+         java-version: 21
+         distribution: temurin
+         architecture: x64      
+    - name: move file
+      run: mv ./gitbuild ./build.gradle
+    - name: GWTests
+      id: gwtests
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: GWTests
+        setup-command: ''
+        command: gradle test --tests "HF_GenWeights*"
+        timeout: 5
+    - name: TreeTests
+      id: treetests
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: TreeTests
+        setup-command: ''
+        command: gradle test --tests "HF_TreeTest*"
+        timeout: 5
+    - name: BinIOTests
+      id: biniotests
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: BinIOTests
+        setup-command: ''
+        command: gradle test --tests "HF_Binary*"
+        timeout: 5
+    - name: EncodeTests
+      id: encodetests
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: EncodeTests
+        setup-command: ''
+        command: gradle test --tests "HF_Encode_*"
+        timeout: 5
+    - name: DecodeTests
+      id: decodetests
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: DecodeTests
+        setup-command: ''
+        command: gradle test --tests "HF_Decode*"
+        timeout: 5
+#    - name: DecodeTests
+#      id: decodetests
+#      uses: education/autograding-command-grader@v1
+#      with:
+#        test-name: DecodeTests
+#        setup-command: ''
+#        command: gradle test --tests "HF_Decode*"
+#        timeout: 5
+    - name: Autograding Reporter
+      uses: education/autograding-grading-reporter@v1
+      env:
+        GWTESTS_RESULTS: "${{steps.gwtests.outputs.result}}"
+        TREETESTS_RESULTS: "${{steps.treetests.outputs.result}}"
+        BINIOTESTS_RESULTS: "${{steps.biniotests.outputs.result}}"
+        ENCODETESTS_RESULTS: "${{steps.encodetests.outputs.result}}"
+        DECODETESTS_RESULTS: "${{steps.decodetests.outputs.result}}"
+      with:
+        runners: gwtests, treetests, biniotests, encodetests, decodetests

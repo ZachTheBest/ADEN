@@ -1,0 +1,5 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,3,1,6,TRUE,1000,move elevator to floor 6
+6,2,6,5,TRUE,1000,then go to floor 5
+46,2,6,1,TRUE,1000,
+48,3,1,6,TRUE,1000,"arrives during close door, elevator should continue to move down"

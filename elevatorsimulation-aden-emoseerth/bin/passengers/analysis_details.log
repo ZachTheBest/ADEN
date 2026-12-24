@@ -1,0 +1,147 @@
+AnalyzeCode Version 1.12
+
+Processing File: Passengers.java
+Analyzing Method: Passengers   Lines: 73 to 94
+Method: Passengers     Lines: 73 to 94
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 15
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getId   Lines: 103 to 105
+Method: getId     Lines: 103 to 105
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getTime   Lines: 112 to 114
+Method: getTime     Lines: 112 to 114
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getNumPass   Lines: 121 to 123
+Method: getNumPass     Lines: 121 to 123
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getOnFloor   Lines: 130 to 132
+Method: getOnFloor     Lines: 130 to 132
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getDestFloor   Lines: 139 to 141
+Method: getDestFloor     Lines: 139 to 141
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: isPolite   Lines: 148 to 150
+Method: isPolite     Lines: 148 to 150
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getWaitTime   Lines: 157 to 159
+Method: getWaitTime     Lines: 157 to 159
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getBoardTime   Lines: 166 to 168
+Method: getBoardTime     Lines: 166 to 168
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: setBoardTime   Lines: 175 to 177
+Method: setBoardTime     Lines: 175 to 177
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getDirection   Lines: 184 to 186
+Method: getDirection     Lines: 184 to 186
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getTimeWillGiveUp   Lines: 193 to 195
+Method: getTimeWillGiveUp     Lines: 193 to 195
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getTimeArrived   Lines: 202 to 204
+Method: getTimeArrived     Lines: 202 to 204
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: setTimeArrived   Lines: 211 to 213
+Method: setTimeArrived     Lines: 211 to 213
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: resetStaticID   Lines: 220 to 222
+Method: resetStaticID     Lines: 220 to 222
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: toString   Lines: 229 to 233
+Method: toString     Lines: 229 to 233
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

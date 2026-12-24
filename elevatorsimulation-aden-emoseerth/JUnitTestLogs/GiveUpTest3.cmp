@@ -1,0 +1,36 @@
+
+
+Processing Reference Log File: GiveUpTest3.log
+Checking Test Log File: GiveUpTest3.log
+Capacity Check PASSED
+Floor Ticks Check PASSED
+Door Ticks Check PASSED
+Pass Per Tick Check PASSED
+Initial State Check PASSED
+Initial Floor Check PASSED
+Checking Calls:
+All Calls Matched - PASS
+Checking States:
+Error Detected in Processing States:
+Test Log File: Time=59   CurrState=STOP   PrevState=CLOSEDR   CurrFloor=6   PrevFloor=6
+Ref Log File:  Time=59   CurrState=MV1FLR   PrevState=CLOSEDR   CurrFloor=6   PrevFloor=6
+State check FAILED
+Checking Boards:
+Error Detected in Processing Boards:
+Test Log File: Time=27   NumPass=1   Floor=2   Dir=Up   ID=2
+Ref Log File:  Time=81   NumPass=1   Floor=2   Dir=Up   ID=2
+Board check FAILED
+Checking Arrivals:
+Error Detected in Processing Arrivals:
+Test Log File: Time=52   NumPass=1   Floor=6   ID=2
+Ref Log File:  Time=52   NumPass=14   Floor=6   ID=0
+Arrivals check FAILED
+Checking Skips:
+Number of Skips mismatches between your log file and the reference log file
+Skips check FAILED
+Checking GiveUps:
+Error Detected in Processing GiveUps:
+Test Log File: Time=27   NumPass=2   Floor=2   Dir=Up   ID=1
+Ref Log File:  Time=81   NumPass=2   Floor=2   Dir=Up   ID=1
+GiveUp check FAILED
+End of Simulation Check PASSED

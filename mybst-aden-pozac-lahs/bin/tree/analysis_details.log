@@ -1,0 +1,174 @@
+AnalyzeCode Version 1.14
+
+Processing File: MyBST.java
+Analyzing Method: MyBST   Lines: 36 to 41
+Method: MyBST     Lines: 36 to 41
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getRoot   Lines: 48 to 51
+Method: getRoot     Lines: 48 to 51
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getSize   Lines: 58 to 61
+Method: getSize     Lines: 58 to 61
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: insert   Lines: 70 to 96
+Method: insert     Lines: 70 to 96
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 17
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: search   Lines: 104 to 118
+Method: search     Lines: 104 to 118
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getStrOrder   Lines: 126 to 128
+Method: getStrOrder     Lines: 126 to 128
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: preorder   Lines: 136 to 142
+Method: preorder     Lines: 136 to 142
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: preorder   Lines: 150 to 157
+Method: preorder     Lines: 150 to 157
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: inorder   Lines: 165 to 171
+Method: inorder     Lines: 165 to 171
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: inorder   Lines: 179 to 186
+Method: inorder     Lines: 179 to 186
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: postorder   Lines: 194 to 200
+Method: postorder     Lines: 194 to 200
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: postorder   Lines: 208 to 215
+Method: postorder     Lines: 208 to 215
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: levelorder   Lines: 225 to 239
+Method: levelorder     Lines: 225 to 239
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 12
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: getMatchingNode   Lines: 247 to 264
+Method: getMatchingNode     Lines: 247 to 264
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 11
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: connectToParent   Lines: 276 to 291
+Method: connectToParent     Lines: 276 to 291
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: findLeftMostNode   Lines: 299 to 309
+Method: findLeftMostNode     Lines: 299 to 309
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: case2   Lines: 318 to 339
+Method: case2     Lines: 318 to 339
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 17
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: case3   Lines: 347 to 371
+Method: case3     Lines: 347 to 371
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 17
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: remove   Lines: 379 to 417
+Method: remove     Lines: 379 to 417
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 24
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

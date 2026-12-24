@@ -1,0 +1,129 @@
+AnalyzeCode Version 1.12
+
+Processing File: ExpressionEvaluator.java
+Analyzing Method: convertToTokens   Lines: 46 to 78
+Method: convertToTokens     Lines: 46 to 78
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 29
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: padTokensWithSpaces   Lines: 91 to 97
+Method: padTokensWithSpaces     Lines: 91 to 97
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 2
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: identifyTokenType   Lines: 107 to 130
+Method: identifyTokenType     Lines: 107 to 130
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 16
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: evaluateExpression   Lines: 145 to 184
+Method: evaluateExpression     Lines: 145 to 184
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 30
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: isOperator   Lines: 194 to 196
+Method: isOperator     Lines: 194 to 196
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: implicitMultiplication   Lines: 205 to 220
+Method: implicitMultiplication     Lines: 205 to 220
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: precedence   Lines: 228 to 236
+Method: precedence     Lines: 228 to 236
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: isNumeric   Lines: 244 to 253
+Method: isNumeric     Lines: 244 to 253
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: applyTopOperator   Lines: 259 to 285
+Method: applyTopOperator     Lines: 259 to 285
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 24
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: checkDataErrors   Lines: 293 to 320
+Method: checkDataErrors     Lines: 293 to 320
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 16
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: checkOpErrors   Lines: 328 to 370
+Method: checkOpErrors     Lines: 328 to 370
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 27
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: checkParenErrors   Lines: 378 to 399
+Method: checkParenErrors     Lines: 378 to 399
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 20
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: mainComputation   Lines: 407 to 430
+Method: mainComputation     Lines: 407 to 430
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 23
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: checkDivZero   Lines: 437 to 444
+Method: checkDivZero     Lines: 437 to 444
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

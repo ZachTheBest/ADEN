@@ -1,0 +1,8 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,1,1,2,TRUE,1000,boards and goes up
+5,1,2,1,TRUE,1000,boards and goes down
+26,1,1,3,TRUE,1000,boards and goes up
+26,1,2,3,TRUE,1000,boards and goes up
+26,1,4,1,TRUE,75,causes elevator to keep moving up instead of changing direction at floor 3
+26,1,3,1,TRUE,1000,boards after picking up on floor 4 and changing direction
+26,1,2,1,TRUE,1000,boards after pickup on floor 3

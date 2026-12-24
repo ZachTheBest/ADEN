@@ -1,0 +1,56 @@
+name: Autograding Tests
+'on':
+- push
+- workflow_dispatch
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up JDK 21 for x64
+      uses: actions/setup-java@v4
+      with:
+         java-version: 21
+         distribution: temurin
+         architecture: x64      
+    - name: move file
+      run: mv ./gitbuild ./build.gradle
+    - name: ExprEvalBasicFunction
+      id: ExprEvalBasicFunction
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: ExprEvalBasicFunctionTest
+        setup-command: ''
+        command: gradle test --tests "ExpressionEvaluatorBasicFunctionTest*"
+        timeout: 5
+    - name: ExprEvalBasicError
+      id: ExprEvalBasicError
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: ExprEvalBasicErrorTest
+        setup-command: ''
+        command: gradle test --tests "ExpressionEvaluatorBasicErrorTest*"
+        timeout: 5
+    - name: ExprEvalAdvanced
+      id: ExprEvalAdvanced
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: ExprEvalAdvancedTest
+        setup-command: ''
+        command: gradle test --tests "ExpressionEvaluatorAdvancedTest*"
+        timeout: 5
+    - name: Autograding Reporter
+      uses: education/autograding-grading-reporter@v1
+      env:
+        EXPREVALBASICFUNCTION_RESULTS: "${{steps.exprevalbasicfunction.outputs.result}}"
+        EXPREVALBASICERROR_RESULTS: "${{steps.exprevalbasicerror.outputs.result}}"
+        EXPREVALADVANCED_RESULTS: "${{steps.exprevaladvanced.outputs.result}}"
+      with:
+        runners: exprevalbasicfunction, exprevalbasicerror, exprevaladvanced

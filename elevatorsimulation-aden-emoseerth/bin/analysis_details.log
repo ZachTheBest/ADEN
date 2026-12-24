@@ -1,0 +1,129 @@
+AnalyzeCode Version 1.12
+
+Processing File: ElevatorSimulation.java
+Analyzing Method: ElevatorSimulation   Lines: 75 to 79
+Method: ElevatorSimulation     Lines: 75 to 79
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: start   Lines: 87 to 106
+Method: start     Lines: 87 to 106
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: true[100:650,100:800]
+        Unsupported: false
+
+Analyzing Method: guiTop   Lines: 113 to 119
+Method: guiTop     Lines: 113 to 119
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 4
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: guiCenter   Lines: 126 to 167
+Method: guiCenter     Lines: 126 to 167
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 39
+  Style Error Count: 0
+      Magic Numbers: true[128:20,139:140,143:30,147:20,147:0.6,148:40,151:40]
+        Unsupported: false
+
+Analyzing Method: guiBottom   Lines: 174 to 199
+Method: guiBottom     Lines: 174 to 199
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 22
+  Style Error Count: 0
+      Magic Numbers: true[181:50,196:10]
+        Unsupported: false
+
+Analyzing Method: updateTime   Lines: 206 to 209
+Method: updateTime     Lines: 206 to 209
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 1
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: updateFloors   Lines: 216 to 225
+Method: updateFloors     Lines: 216 to 225
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: updateFloorCounts   Lines: 234 to 240
+Method: updateFloorCounts     Lines: 234 to 240
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: updateElevatorState   Lines: 250 to 256
+Method: updateElevatorState     Lines: 250 to 256
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 4
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: updateElevatorVisual   Lines: 265 to 273
+Method: updateElevatorVisual     Lines: 265 to 273
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: true[269:5,270:8,271:18]
+        Unsupported: false
+
+Analyzing Method: stateSymbol   Lines: 282 to 302
+Method: stateSymbol     Lines: 282 to 302
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 17
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: endSim   Lines: 307 to 312
+Method: endSim     Lines: 307 to 312
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: startTimeline   Lines: 317 to 327
+Method: startTimeline     Lines: 317 to 327
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: main   Lines: 334 to 347
+Method: main     Lines: 334 to 347
+         Visibility: public
+   Javadoc Comments: true
+    Code Line Count: 12
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+

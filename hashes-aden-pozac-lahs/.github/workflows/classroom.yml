@@ -1,0 +1,74 @@
+name: Autograding Tests
+'on':
+- push
+- workflow_dispatch
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up JDK 21 for x64
+      uses: actions/setup-java@v4
+      with:
+         java-version: 21
+         distribution: temurin
+         architecture: x64      
+    - name: move file
+      run: mv ./gitbuild ./build.gradle
+    - name: LP1
+      id: lp1
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: lp1
+        setup-command: ''
+        command: gradle test --tests "BasicIntHashLP1Test"
+        timeout: 5
+    - name: LP2
+      id: lp2
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: lp2
+        setup-command: ''
+        command: gradle test --tests "BasicIntHashLP2Test"
+        timeout: 5
+    - name: QP
+      id: qp
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: qp
+        setup-command: ''
+        command: gradle test --tests "BasicIntHashQPTest"
+        timeout: 5
+    - name: LL
+      id: ll
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: ll
+        setup-command: ''
+        command: gradle test --tests "BasicIntHashLLTest"
+        timeout: 5
+    - name: Cuckoo
+      id: cuckoo
+      uses: education/autograding-command-grader@v1
+      with:
+        test-name: cuckoo
+        setup-command: ''
+        command: gradle test --tests "BasicIntHashCuckooTest"
+        timeout: 5
+    - name: Autograding Reporter
+      uses: education/autograding-grading-reporter@v1
+      env:
+        LP1_RESULTS: "${{steps.lp1.outputs.result}}"
+        LP2_RESULTS: "${{steps.lp2.outputs.result}}"
+        QP_RESULTS: "${{steps.qp.outputs.result}}"
+        LL_RESULTS: "${{steps.ll.outputs.result}}"
+        CUCKOO_RESULTS: "${{steps.cuckoo.outputs.result}}"
+      with:
+        runners: lp1,lp2,qp,ll,cuckoo

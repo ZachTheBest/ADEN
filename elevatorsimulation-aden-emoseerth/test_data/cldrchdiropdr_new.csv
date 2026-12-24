@@ -1,0 +1,4 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,7,1,3,TRUE,1000,move elevator to floor 3
+23,2,2,1,TRUE,1000,
+26,1,3,1,TRUE,1000,arrives durinig close door before change of direction; should cause elevator to open door

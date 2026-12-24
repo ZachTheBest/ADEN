@@ -1,0 +1,5 @@
+Time,NumPass,FromFloor,ToFloor,Polite,Wait,
+2,7,1,4,TRUE,1000,move elevator to floor 4
+23,2,4,2,TRUE,1000,boards and moves elevator to floor 2
+45,1,3,4,TRUE,1000,
+47,1,2,4,TRUE,1000,"arrives during close door state, before direction change; should open door"

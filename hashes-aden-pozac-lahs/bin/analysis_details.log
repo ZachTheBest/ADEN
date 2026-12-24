@@ -1,0 +1,174 @@
+AnalyzeCode Version 1.14
+
+Processing File: IntHashBenchmarkBTest.java
+Analyzing Method: setUpBeforeClass   Lines: 124 to 133
+Method: setUpBeforeClass     Lines: 124 to 133
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 6
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: writeBenchMarkData   Lines: 145 to 173
+Method: writeBenchMarkData     Lines: 145 to 173
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 29
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: writeHashAnalysisData   Lines: 185 to 216
+Method: writeHashAnalysisData     Lines: 185 to 216
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 32
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: tearDownAfterClass   Lines: 224 to 231
+Method: tearDownAfterClass     Lines: 224 to 231
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 4
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: setUp   Lines: 238 to 240
+Method: setUp     Lines: 238 to 240
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 0
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: tearDown   Lines: 247 to 249
+Method: tearDown     Lines: 247 to 249
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 0
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: benchmark_LP_test   Lines: 272 to 313
+Method: benchmark_LP_test     Lines: 272 to 313
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 27
+  Style Error Count: 0
+      Magic Numbers: true[280:1.1]
+        Unsupported: false
+
+Analyzing Method: benchmark_QP_test   Lines: 336 to 373
+Method: benchmark_QP_test     Lines: 336 to 373
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 27
+  Style Error Count: 0
+      Magic Numbers: true[342:1.1]
+        Unsupported: false
+
+Analyzing Method: benchmark_LL_test   Lines: 396 to 432
+Method: benchmark_LL_test     Lines: 396 to 432
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 27
+  Style Error Count: 0
+      Magic Numbers: true[402:1.1]
+        Unsupported: false
+
+Analyzing Method: benchmark_Cuckoo_test   Lines: 455 to 491
+Method: benchmark_Cuckoo_test     Lines: 455 to 491
+         Visibility: protected
+   Javadoc Comments: true
+    Code Line Count: 27
+  Style Error Count: 0
+      Magic Numbers: true[461:1.1]
+        Unsupported: false
+
+Analyzing Method: measureContains   Lines: 499 to 510
+Method: measureContains     Lines: 499 to 510
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: measureRemove   Lines: 518 to 529
+Method: measureRemove     Lines: 518 to 529
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: measureAdd   Lines: 537 to 548
+Method: measureAdd     Lines: 537 to 548
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 8
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: analyzeHash   Lines: 559 to 566
+Method: analyzeHash     Lines: 559 to 566
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 3
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: analyzeLPHash   Lines: 592 to 617
+Method: analyzeLPHash     Lines: 592 to 617
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 22
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: genNRandomInts   Lines: 626 to 629
+Method: genNRandomInts     Lines: 626 to 629
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 2
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: processInputFile   Lines: 637 to 645
+Method: processInputFile     Lines: 637 to 645
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: shuffleArray   Lines: 655 to 664
+Method: shuffleArray     Lines: 655 to 664
+         Visibility: private
+   Javadoc Comments: false
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
+Analyzing Method: reportData   Lines: 673 to 681
+Method: reportData     Lines: 673 to 681
+         Visibility: private
+   Javadoc Comments: true
+    Code Line Count: 7
+  Style Error Count: 0
+      Magic Numbers: false
+        Unsupported: false
+
